@@ -1,0 +1,62 @@
+{
+    "Energy (kcal)": {
+        "per 100g": 384.0,
+        "Per serve (75g)": 288.0,
+        "%GDA* per serve": "14%",
+        "% RDA per serve": null
+    },
+    "Protein (g)": {
+        "per 100g": 8.2,
+        "Per serve (75g)": 6.2,
+        "%GDA* per serve": "12%",
+        "% RDA per serve": null
+    },
+    "Carbohydrate (g)": {
+        "per 100g": 59.6,
+        "Per serve (75g)": 44.7,
+        "%GDA* per serve": "17%",
+        "% RDA per serve": null
+    },
+    "Total Sugars(g)": {
+        "per 100g": 1.8,
+        "Per serve (75g)": 1.4,
+        "%GDA* per serve": "2%",
+        "% RDA per serve": null
+    },
+    "Added Sugars(g)": {
+        "per 100g": 1.1,
+        "Per serve (75g)": 0.8,
+        "%GDA* per serve": null,
+        "% RDA per serve": null
+    },
+    "Total Fat (g)": {
+        "per 100g": 12.5,
+        "Per serve (75g)": 9.4,
+        "%GDA* per serve": "13%",
+        "% RDA per serve": null
+    },
+    "Saturated Fat (g) (not more than)": {
+        "per 100g": 8.2,
+        "Per serve (75g)": 6.2,
+        "%GDA* per serve": "31%",
+        "% RDA per serve": null
+    },
+    "Trans Fat(g) (not more than)": {
+        "per 100g": 0.13,
+        "Per serve (75g)": 0.1,
+        "%GDA* per serve": null,
+        "% RDA per serve": null
+    },
+    "Sodium (mg)": {
+        "per 100g": 1000.0,
+        "Per serve (75g)": 750.0,
+        "%GDA* per serve": "31%",
+        "% RDA per serve": null
+    },
+    "Iron (mg)": {
+        "per 100g": 6.9,
+        "Per serve (75g)": 5.17,
+        "%GDA* per serve": null,
+        "% RDA per serve": "17%"
+    }
+}
